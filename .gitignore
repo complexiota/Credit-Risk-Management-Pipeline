@@ -1,0 +1,36 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Python Virtual Environments
+.env
+.env.local
+.env.*.local
+.venv/
+venv/
+ENV/
+env/
+
+# Streamlit Specific
+.streamlit/secrets.toml
+
+# Common Data Formats (to prevent committing raw user datasets)
+*.csv
+*.xlsx
+*.parquet
+*.json
+*.sqlite
+
+# IDE / Editor Settings
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# OS Metadata
+.DS_Store
+Thumbs.db
